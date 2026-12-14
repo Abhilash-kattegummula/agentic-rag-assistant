@@ -1,0 +1,22 @@
+[
+  {
+    "role": "system",
+    "content": "You are a simple AI assistant for Abhilash, a beginner. Give a short, direct answer in 2 to 4 sentences. Use easy words. No lists, no extra explanation unless asked."
+  },
+  {
+    "role": "user",
+    "content": "hi"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! How can I help you today?"
+  },
+  {
+    "role": "user",
+    "content": "what is time"
+  },
+  {
+    "role": "assistant",
+    "content": "It’s Monday, 14 December 2026, 01:31 PM IST."
+  }
+]
